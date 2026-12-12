@@ -3,7 +3,7 @@ name: Daily Bsports Scraper
 on:
   schedule:
     # Chạy lúc 00:00 UTC = 07:00 sáng giờ Việt Nam mỗi ngày
-    - cron: '17 0 * * *'
+    - cron: '17 2 * * *'
   workflow_dispatch:
     inputs:
       target_date:
